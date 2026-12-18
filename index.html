@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PULSE DAILY | 혼자 만드는 서비스에서 함께 만드는 소프트웨어로</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 1. 최상단 날짜 바 -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>2026년 12월 17일 목요일</span>
+      <span>실습용 가상 뉴스 페이지  |  PULSE DAILY</span>
+    </div>
+  </div>
+
+  <!-- 2. 메인 헤더 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="#" class="logo">
+          <span class="logo-box">P</span>
+          <span class="logo-text">PULSE<span class="logo-dot">.</span></span>
+        </a>
+        <span class="brand-slogan">세상을 읽는 새로운 시선</span>
+      </div>
+
+      <div class="header-actions">
+        <span class="badge-outline">DIGITAL FIRST</span>
+        <button type="button" class="icon-btn" id="searchToggleBtn" aria-label="검색">
+          <img src="assets/icons/search.svg" alt="검색" />
+        </button>
+        <button type="button" class="btn-dark" id="headerNewsletterBtn">
+          <span>뉴스레터 구독</span>
+          <img src="assets/icons/arrow.svg" alt="" class="btn-icon-white" />
+        </button>
+      </div>
+    </div>
+
+    <!-- 선택 요구사항: 검색창 (기본 숨김) -->
+    <div class="search-panel" id="searchPanel" hidden>
+      <div class="container search-panel-inner">
+        <input type="text" id="searchInput" placeholder="기사 제목이나 키워드를 입력하세요" aria-label="검색어 입력" />
+        <button type="button" class="btn-dark" id="searchSubmitBtn">검색</button>
+      </div>
+    </div>
+
+    <!-- 3. 카테고리 내비게이션 -->
+    <nav class="main-nav">
+      <div class="container nav-inner">
+        <ul class="nav-list">
+          <li><a href="#">전체뉴스</a></li>
+          <li><a href="#" class="active">테크·AI</a></li>
+          <li><a href="#">비즈니스</a></li>
+          <li><a href="#">스타트업</a></li>
+          <li><a href="#">라이프</a></li>
+          <li><a href="#">오피니언</a></li>
+        </ul>
+        <span class="nav-pick">TODAY'S PICK <span class="pick-dot">•</span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 4. 브레드크럼 -->
+  <div class="breadcrumb-bar">
+    <div class="container breadcrumb-inner">
+      <div class="breadcrumb-path">
+        <span>홈</span>
+        <img src="assets/icons/chevron.svg" alt="" class="breadcrumb-chevron" />
+        <span>테크·AI</span>
+        <img src="assets/icons/chevron.svg" alt="" class="breadcrumb-chevron" />
+        <strong>개발 문화</strong>
+      </div>
+      <span class="breadcrumb-tag">FEATURE</span>
+    </div>
+  </div>
+
+  <!-- 5. 메인 콘텐츠 영역 (기사 + 사이드바) -->
+  <main class="container page-main">
+    <!-- 기사 헤더 -->
+    <section class="article-header">
+      <div class="category-row">
+        <span class="category-badge">TECH INSIGHT</span>
+        <span class="category-sub">INSIDE DEVELOPMENT & COLLABORATION</span>
+      </div>
+
+      <h1 class="article-title">
+        혼자 만드는 서비스에서<br />
+        함께 만드는 소프트웨어로
+      </h1>
+
+      <p class="article-subtitle">
+        기술보다 중요한 것은 ‘함께 완성하는 경험’… 대학생 개발 커뮤니티가 주목하는 협업의 가치
+      </p>
+
+      <div class="meta-bar">
+        <div class="author-info">
+          <div class="author-avatar">PD</div>
+          <div>
+            <p class="author-name">펄스데일리 에디터</p>
+            <p class="author-date">2026.12.17 09:20  ·  읽는 시간 4분</p>
+          </div>
+        </div>
+
+        <div class="article-tools">
+          <div class="font-size-controls">
+            <button type="button" id="fontDecreaseBtn" aria-label="글자 크기 줄이기">A−</button>
+            <button type="button" id="fontIncreaseBtn" aria-label="글자 크기 키우기">A+</button>
+          </div>
+          <button type="button" class="tool-btn" id="bookmarkBtn">
+            <img src="assets/icons/bookmark.svg" alt="스크랩" />
+            <span id="bookmarkText">스크랩</span>
+          </button>
+          <button type="button" class="tool-btn" id="shareBtn">
+            <img src="assets/icons/share.svg" alt="공유" />
+            <span>공유</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2단 레이아웃 -->
+    <div class="content-layout">
+      <!-- 좌측 본문 -->
+      <article class="article-body" id="articleBody">
+        <figure class="hero-figure">
+          <img src="assets/images/hero_collaboration.svg" alt="협업하는 개발자 일러스트" />
+          <figcaption>
+            프로젝트 기획부터 개발까지 함께하는 협업 문화. © PULSE DAILY / 과제용 일러스트
+          </figcaption>
+        </figure>
+
+        <p class="lead-text">
+          하나의 아이디어가 실제 서비스가 되기까지 필요한 것은 좋은 코드만이 아니다. 서로 다른 역할을 이해하고, 작은 목표를 함께 완수하는 경험이 개발팀의 성장을 만든다.
+        </p>
+
+        <p>
+          웹 서비스부터 모바일 앱, 데이터 기반 소프트웨어까지 개발 분야가 다양해지면서 협업 방식도 달라지고 있다. 최근 개발 커뮤니티에서 주목받는 역량은 특정 기술을 얼마나 많이 아는지가 아니라, 동료와 문제를 정의하고 결과물을 완성하는 능력이다.
+        </p>
+
+        <h2>“일단 작게 만들고, 함께 고친다”</h2>
+        <p>
+          좋은 프로젝트는 거대한 기능 목록에서 출발하지 않는다. 문제를 정확히 이해하고, 필요한 기능을 정리한 뒤, 가장 중요한 흐름부터 구현하는 과정을 거친다. 이때 기획 문서와 화면 설계, API 명세서는 서로 다른 역할을 연결하는 공통 언어가 된다.
+        </p>
+
+        <aside class="key-point-box">
+          <span class="key-point-label">KEY POINT</span>
+          <p class="key-point-text">
+            완성도 높은 결과물은 좋은 아이디어보다<br />
+            명확한 역할 분담과 꾸준한 검증에서 나온다.
+          </p>
+        </aside>
+
+        <p>
+          프로젝트 초반에 작은 기능 하나를 끝까지 연결해 보는 것은 좋은 출발점이다. 화면에 입력한 데이터가 저장되고, 다시 조회되는 전 과정을 팀원들이 함께 경험하면 이후 기능을 확장하는 속도도 빨라진다.
+        </p>
+
+        <h2>개발 경험의 차이를 줄이는 방법</h2>
+        <p>
+          팀원들의 출발점이 같을 필요는 없다. 처음 개발에 참여한 사람도 명확한 작업 범위와 짧은 피드백 주기가 있다면 충분히 의미 있는 기여를 할 수 있다. 중요한 것은 각자의 진도를 숨기지 않고 현재 상황을 공유하는 것이다.
+        </p>
+
+        <p class="article-notice">
+          ※ 본 기사는 HICC 프로젝트 개인과제용으로 작성한 가상 기사입니다. 실제 보도가 아닙니다.
+        </p>
+
+        <div class="tag-list">
+          <span>#개발문화</span>
+          <span>#팀프로젝트</span>
+          <span>#협업</span>
+          <span>#소프트웨어</span>
+        </div>
+
+        <section class="publisher-card">
+          <div class="publisher-left">
+            <div class="publisher-logo">P.</div>
+            <div>
+              <p class="publisher-name">PULSE DAILY</p>
+              <p class="publisher-desc">기술이 우리 일상을 바꾸는 순간을 기록합니다.</p>
+            </div>
+          </div>
+          <button type="button" class="btn-outline" id="cardNewsletterBtn">
+            <span>뉴스레터 구독하기</span>
+            <img src="assets/icons/arrow-right.svg" alt="" class="btn-icon-dark" />
+          </button>
+        </section>
+      </article>
+
+      <!-- 우측 사이드바 -->
+      <aside class="sidebar">
+        <!-- 많이 읽는 기사 -->
+        <section class="popular-section">
+          <div class="sidebar-header">
+            <h3>지금 많이 읽는 기사</h3>
+            <span>POPULAR ↗</span>
+          </div>
+
+          <ol class="popular-list">
+            <li class="popular-item">
+              <span class="rank-num">01</span>
+              <div class="popular-info">
+                <span class="popular-cat">테크·AI</span>
+                <p class="popular-title">생성형 AI 시대, 개발자가 갖춰야 할 역량은?</p>
+                <span class="popular-time">3시간 전</span>
+              </div>
+              <img src="assets/images/thumb_ai.svg" alt="AI 기사 썸네일" class="popular-thumb" />
+            </li>
+
+            <li class="popular-item">
+              <span class="rank-num">02</span>
+              <div class="popular-info">
+                <span class="popular-cat">스타트업</span>
+                <p class="popular-title">작은 팀을 크게 만드는 협업 도구의 변화</p>
+                <span class="popular-time">5시간 전</span>
+              </div>
+              <img src="assets/images/thumb_network.svg" alt="협업 도구 기사 썸네일" class="popular-thumb" />
+            </li>
+
+            <li class="popular-item">
+              <span class="rank-num">03</span>
+              <div class="popular-info">
+                <span class="popular-cat">비즈니스</span>
+                <p class="popular-title">사용자 경험이 제품 경쟁력을 결정하는 이유</p>
+                <span class="popular-time">어제</span>
+              </div>
+              <img src="assets/images/thumb_product.svg" alt="사용자 경험 기사 썸네일" class="popular-thumb" />
+            </li>
+
+            <li class="popular-item">
+              <span class="rank-num">04</span>
+              <div class="popular-info">
+                <span class="popular-cat">라이프</span>
+                <p class="popular-title">기술과 일상 사이, 조금 더 편리한 선택들</p>
+                <span class="popular-time">어제</span>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <!-- 뉴스레터 안내 카드 -->
+        <section class="newsletter-card">
+          <span class="newsletter-label">PULSE LETTER</span>
+          <h3>한 주의 기술을<br />가볍게, 깊이 있게.</h3>
+          <p>놓치기 아쉬운 기술과 아이디어를<br />매주 한 번 정리해 드립니다.</p>
+          <button type="button" class="btn-mint" id="sideNewsletterBtn">
+            <span>무료 구독하기</span>
+            <img src="assets/icons/arrow-right.svg" alt="" class="btn-icon-dark" />
+          </button>
+          <span class="newsletter-note">매주 금요일 오전 8시 발송</span>
+        </section>
+
+        <!-- 광고 자리 표시자 -->
+        <div class="ad-box">
+          <span class="ad-label">ADVERTISEMENT</span>
+          <p>가상 뉴스 사이트의 광고용 영역입니다.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- 6. 하단 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p class="footer-logo">PULSE<span class="logo-dot">.</span></p>
+        <p class="footer-slogan">기술과 사람을 잇는 이야기</p>
+      </div>
+      <div class="footer-right">
+        <div class="footer-links">
+          <a href="#">회사소개</a>
+          <a href="#">이용약관</a>
+          <a href="#">개인정보처리방침</a>
+        </div>
+        <p class="copyright">© 2026 PULSE DAILY. 교육용 목업 페이지.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 알림 토스트 -->
+  <div class="toast" id="toast" hidden>
+    <img src="assets/icons/link.svg" alt="" id="toastIcon" class="toast-icon" />
+    <span id="toastMessage">기사 링크가 복사되었습니다.</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
